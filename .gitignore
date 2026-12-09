@@ -1,0 +1,11 @@
+# raw csvs are ~125MB, get them with scripts/download_data.py
+data/raw/
+*.duckdb
+*.duckdb.wal
+
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+.streamlit/secrets.toml
