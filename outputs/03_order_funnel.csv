@@ -1,0 +1,7 @@
+step,orders,pct_of_placed,pct_of_previous_step
+placed,99092,100.0,
+approved,98957,99.86,99.86
+shipped,97378,98.27,98.4
+delivered,96203,97.08,98.79
+delivered_on_time,89672,90.49,93.21
+on_time_and_4_5_stars,73734,74.41,82.23

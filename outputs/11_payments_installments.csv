@@ -1,0 +1,21 @@
+main_payment_type,basket_size,orders,avg_installments,pct_paid_in_installments
+boleto,1. < R$50,3991,1.0,0.0
+boleto,2. R$50-100,6347,1.0,0.0
+boleto,3. R$100-200,5910,1.0,0.0
+boleto,4. R$200-500,2623,1.0,0.0
+boleto,5. R$500+,664,1.0,0.0
+credit_card,1. < R$50,11603,1.75,39.8
+credit_card,2. R$50-100,22043,2.72,57.2
+credit_card,3. R$100-200,24360,3.81,77.9
+credit_card,4. R$200-500,12673,5.17,87.0
+credit_card,5. R$500+,3433,7.18,92.2
+debit_card,1. < R$50,363,1.0,0.0
+debit_card,2. R$50-100,480,1.0,0.0
+debit_card,3. R$100-200,431,1.0,0.0
+debit_card,4. R$200-500,198,1.0,0.0
+debit_card,5. R$500+,42,1.0,0.0
+voucher,1. < R$50,753,1.0,0.1
+voucher,2. R$50-100,1098,1.05,3.6
+voucher,3. R$100-200,845,1.25,11.1
+voucher,4. R$200-500,284,1.52,17.6
+voucher,5. R$500+,57,1.56,24.6

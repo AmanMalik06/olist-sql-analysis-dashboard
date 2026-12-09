@@ -1,0 +1,9 @@
+first_review_bucket,first_delivery,customers,pct_came_back,median_days_to_second_order
+1-2 stars,late,2343,2.82,22.0
+1-2 stars,on time,4891,4.03,14.0
+3 stars,late,366,4.37,15.0
+3 stars,on time,4436,3.72,28.0
+4-5 stars,late,875,3.54,49.0
+4-5 stars,on time,42137,4.07,50.0
+no review,late,87,1.15,0.0
+no review,on time,326,4.29,50.5

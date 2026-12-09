@@ -1,0 +1,8 @@
+segment,customers,pct_customers,revenue,pct_revenue,avg_recency_days,avg_spend
+New big spender,14410,15.4,4354655.0,28.2,92.0,302.2
+Lost big spender,13782,14.8,4242080.0,27.5,394.0,307.8
+Cooling off,18070,19.4,2737617.0,17.7,220.0,151.5
+Lost,22566,24.2,1640538.0,10.6,396.0,72.7
+New,21729,23.3,1584619.0,10.3,90.0,72.93
+"Repeat, drifting",1598,1.7,476802.0,3.1,320.0,298.37
+Loyal,1203,1.3,388152.0,2.5,89.0,322.65
