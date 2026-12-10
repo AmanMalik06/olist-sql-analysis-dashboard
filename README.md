@@ -1,6 +1,6 @@
 # Olist E-commerce: SQL Analysis + Live Dashboard
 
-**Live dashboard:** https://aman-olist-dashboard.streamlit.app
+**Live dashboard:** https://amanmalik-olist-sql.streamlit.app
 
 I wanted one project where SQL does the heavy lifting, on real data that's actually messy, not a clean CSV someone already prepared. So I took the Olist dataset (about 100k real orders from a Brazilian online marketplace, spread over 9 tables), loaded it into DuckDB, cleaned it in SQL, and wrote the analysis as plain `.sql` files. The dashboard runs on the same tables, so you can filter by month and state and see the numbers change.
 
